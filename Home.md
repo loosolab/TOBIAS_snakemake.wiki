@@ -36,12 +36,12 @@ $ snakemake --configfile TOBIAS_example.config --cores [number of cores] --use-c
 ```
 
 ## Pipeline workflow
-<img width=800 src="https://github.molgen.mpg.de/loosolab/TOBIAS_snakemake/blob/master/figures/snakemake_workflow.png">
+<img width=800 src="https://github.com/loosolab/TOBIAS_snakemake/blob/master/figures/snakemake_workflow.png">
 
 The pipeline extracts all needed information from its config file. 
 In the preprocessing part, peaks are called for each sample. To ensure that a condition comparison is possible, these peaks are merged across conditions. Afterwards, peaks are annotated using [UROPA]( https://www.nature.com/articles/s41598-017-02464-y). Additionally, the condition .bam files are merged to be used in the subsequent analysis. 
-In the analysis part, the condition .bam file(s) are be corrected by  [ATACorrect]( https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/ATACorrect) and investigated for binding affinity by [FootprintScores]( https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/Footprintscores). 
-Using the PWM motifs as specified in the config, motif occurrences are determined and assigned with scores related to the FootprintScores by [BINDetect]( https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/BINDetect). Beside textual results, the pipeline creates various visualizations such as aggregated footprint plots for comparison within and between conditions.
+In the analysis part, the condition .bam file(s) are be corrected by  [ATACorrect]( https://github.com/loosolab/TOBIAS/wiki/ATACorrect) and investigated for binding affinity by [FootprintScores]( https://github.com/loosolab/TOBIAS/wiki/Footprintscores). 
+Using the PWM motifs as specified in the config, motif occurrences are determined and assigned with scores related to the FootprintScores by [BINDetect]( https://github.com/loosolab/TOBIAS/wiki/BINDetect). Beside textual results, the pipeline creates various visualizations such as aggregated footprint plots for comparison within and between conditions.
 
 ## Output
 
@@ -55,7 +55,7 @@ The pipeline run will create a folder-structure containing results from each par
 - peak_calling/
   - Peak calling results for each replicate + the joined peak sets 
 - peak_annotation/
-   - Annotation of merged peaks using [UROPA](https://github.molgen.mpg.de/loosolab/UROPA).
+   - Annotation of merged peaks using [UROPA](https://github.com/loosolab/UROPA).
 - bias_correction/
   - output from TOBIAS ATACorrect (per condition)
 - footprinting/
