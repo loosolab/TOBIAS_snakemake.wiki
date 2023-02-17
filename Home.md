@@ -36,7 +36,7 @@ $ snakemake --configfile TOBIAS_example.config --cores [number of cores] --use-c
 ```
 
 ## Pipeline workflow
-<img width=800 src="https://github.com/loosolab/TOBIAS_snakemake/blob/master/figures/snakemake_workflow.png">
+<img width=800 src="https://github.com/loosolab/TOBIAS_snakemake/blob/main/figures/snakemake_workflow.png">
 
 The pipeline extracts all needed information from its config file. 
 In the preprocessing part, peaks are called for each sample. To ensure that a condition comparison is possible, these peaks are merged across conditions. Afterwards, peaks are annotated using [UROPA]( https://www.nature.com/articles/s41598-017-02464-y). Additionally, the condition .bam files are merged to be used in the subsequent analysis. 
